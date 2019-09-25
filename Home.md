@@ -8,6 +8,6 @@ We propose a calculation model for the analysis of the current waveform in ferri
 
 # How to use
 
-Read the Readme file
+Read the README file
 
 # How to Cite
