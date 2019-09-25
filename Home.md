@@ -1,4 +1,4 @@
-Welcome to the Computation-of-ferrite-inductor-current-in-DC-DC-buck-converter wiki!
+Welcome to the Inductor-current-computation-in-buck-converter wiki!
 
 # Introduction
 
