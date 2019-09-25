@@ -6,6 +6,9 @@ We propose a calculation model for the analysis of the current waveform in ferri
 
 # Project Team
 
+Prof. Carlo Stefano Ragusa, Confirmed Associate Professor of Department of Energy, Politecnico di Torino, Italy
+Dr. Luigi Solimene, Phd candidate of Department of Energy, Politecnico di Torino, Italy
+
 # How to use
 
 Read the README file
