@@ -12,6 +12,6 @@ We propose a calculation model for the analysis of the current waveform in ferri
 
 # How to use
 
-Read the README file
+Read the Documentation file
 
 # How to Cite
